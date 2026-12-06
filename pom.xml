@@ -42,7 +42,7 @@
         <dependency>
             <groupId>com.github.lambdatest</groupId>
             <artifactId>lambdatest-tunnel-binary</artifactId>
-            <version>1.0.16</version>
+            <version>4.0.2</version>
         </dependency>
         <dependency>
             <groupId>org.apache.maven.plugins</groupId>
